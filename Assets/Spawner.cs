@@ -12,7 +12,7 @@ public class Spawner : MonoBehaviour
         currentSpawnTimer += Time.deltaTime;
         if(currentSpawnTimer >= spawnTimer)
         {
-            Instantiate(pipe, new Vector2(transform.position.x , Random.Range(-5f, 5f)), transform.rotation);
+            Instantiate(pipe, new Vector2(transform.position.x , Random.Range(-2.5f, 2.5f)), transform.rotation);
             currentSpawnTimer = 0f;
         }
     }
