@@ -14,7 +14,7 @@ public class spawn : MonoBehaviour
         currentspawntimer += Time.deltaTime;
         if (currentspawntimer >= spawntimer)
         {
-            Instantiate(pip, new Vector2(transform.position.x, Random.Range(1f, 2.81f)), transform.rotation);
+            Instantiate(pip, new Vector2(transform.position.x, Random.Range(0.7f, 6f)), transform.rotation);
             currentspawntimer = 0f;  
         }
         
